@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contador Fiscal Querétaro | Ahorra Impuestos Legalmente — ADG 28 Consultores</title>
+  <meta name="description" content="Contadores certificados en Querétaro. Reducimos tus impuestos, regularizamos tu empresa ante el SAT y manejamos tu nómina. +35 años. Consulta GRATIS hoy."/>
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700;900&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --navy:#0d1e30; --navy2:#1a2f47; --navy3:#243d57;
+      --gold:#c9a84c; --gold2:#e8c97e; --gold3:#f5e8c2;
+      --cream:#f7f3eb; --white:#ffffff; --gray:#6b7280; --lgray:#f1f0ee;
+      --green:#16a34a; --green2:#22c55e;
+      --red:#dc2626; --orange:#ea580c;
+      --radius:14px;
+    }
+    html{scroll-behavior:smooth}
+    body{font-family:'Outfit',sans-serif;background:var(--cream);color:var(--navy);overflow-x:hidden}
+    /* ─── NAV ─── */
+    nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:14px 60px;display:flex;align-items:center;justify-content:space-between;transition:all 0.4s}
+    nav.scrolled{top:0;background:rgba(13,30,48,0.97);backdrop-filter:blur(20px);padding:12px 60px;box-shadow:0 2px 40px rgba(0,0,0,0.4)}
+    .nav-logo{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.35rem;color:var(--white);letter-spacing:1px;text-decoration:none}
+    .nav-logo span{color:var(--gold)}
+    .nav-right{display:flex;align-items:center;gap:18px}
+    .nav-phone{color:rgba(255,255,255,0.7);font-size:0.82rem;text-decoration:none;display:flex;align-items:center;gap:6px;transition:color 0.2s}
+    .nav-phone:hover{color:var(--gold2)}
+    .nav-cta-btn{display:inline-flex;align-items:center;gap:7px;background:var(--gold);color:var(--navy);font-weight:700;font-size:0.8rem;padding:9px 18px;border-radius:8px;text-decoration:none;transition:all 0.2s;white-space:nowrap}
+    .nav-cta-btn:hover{background:var(--gold2);transform:translateY(-1px)}
+
+    /* ─── HERO ─── */
+    .hero{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:flex-start;background:var(--navy)}
+    .hero-bg{position:absolute;inset:0;z-index:0;background-image:url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1800&q=80');background-size:cover;background-position:center top}
+    .hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(13,30,48,0.97) 0%,rgba(13,30,48,0.94) 50%,rgba(13,30,48,0.72) 100%)}
+    .hero-grid{position:absolute;inset:0;z-index:1;pointer-events:none;background-image:linear-gradient(rgba(201,168,76,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.04) 1px,transparent 1px);background-size:60px 60px;animation:gridShift 24s linear infinite}
+    @keyframes gridShift{from{background-position:0 0}to{background-position:60px 60px}}
+    .particles{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+    .particle{position:absolute;width:2px;height:2px;background:var(--gold);border-radius:50%;opacity:0;animation:floatUp var(--dur,8s) var(--delay,0s) ease-in-out infinite}
+    @keyframes floatUp{0%{transform:translateY(100vh) scale(0);opacity:0}10%{opacity:0.5}90%{opacity:0.15}100%{transform:translateY(-10vh) scale(1);opacity:0}}
+
+    .hero-inner{position:relative;z-index:3;width:100%;max-width:1360px;margin:0 auto;padding:88px 60px 60px;display:grid;grid-template-columns:1fr 440px;gap:56px;align-items:start}
+
+    /* Hero Left */
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.3);color:var(--gold2);font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:7px 14px;border-radius:100px;margin-bottom:20px;animation:fadeUp 0.6s 0.1s both}
+    .eyebrow-dot{width:6px;height:6px;background:var(--green2);border-radius:50%;animation:pulse 2s infinite;flex-shrink:0}
+    @keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(34,197,94,0.25)}50%{box-shadow:0 0 0 7px rgba(34,197,94,0.05)}}
+
+    .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,4.5vw,3.8rem);font-weight:900;color:var(--white);line-height:1.1;margin-bottom:20px;animation:fadeUp 0.6s 0.2s both}
+    .hero h1 .gold{color:var(--gold);position:relative}
+    .hero h1 .gold::after{content:'';position:absolute;bottom:2px;left:0;right:0;height:2px;background:var(--gold);opacity:0.4;border-radius:2px}
+    .hero h1 .accent{display:block;font-size:0.42em;font-weight:600;color:rgba(255,255,255,0.55);letter-spacing:0.5px;margin-bottom:4px;font-family:'Outfit',sans-serif;text-transform:uppercase}
+
+    .hero-sub{font-size:1rem;color:rgba(255,255,255,0.65);line-height:1.75;max-width:480px;margin-bottom:28px;font-weight:300;animation:fadeUp 0.6s 0.3s both}
+    .hero-sub strong{color:rgba(255,255,255,0.9);font-weight:600}
+
+    /* Hook strip */
+    .hooks{display:flex;flex-direction:column;gap:9px;margin-bottom:30px}
+    .hook{display:flex;align-items:center;gap:11px;font-size:0.91rem;color:rgba(255,255,255,0.8);opacity:0;transform:translateX(-16px);transition:opacity 0.5s ease,transform 0.5s ease}
+    .hook.on{opacity:1;transform:translateX(0)}
+    .hook-ico{width:20px;height:20px;border:1.5px solid var(--gold);border-radius:50%;background:rgba(201,168,76,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .hook-ico svg{opacity:1}
+
+    /* Hero CTAs */
+    .hero-ctas{display:flex;flex-direction:column;gap:10px;max-width:460px;animation:fadeUp 0.6s 0.45s both}
+    .btn-wa-hero{display:flex;align-items:center;justify-content:center;gap:11px;background:var(--green2);color:#fff;font-weight:800;font-size:1.05rem;padding:17px 28px;border-radius:13px;text-decoration:none;transition:all 0.3s;box-shadow:0 8px 30px rgba(34,197,94,0.45),0 0 0 0 rgba(34,197,94,0.3)}
+    .btn-wa-hero:hover{background:var(--green);transform:translateY(-3px);box-shadow:0 14px 40px rgba(34,197,94,0.55)}
+    .btn-wa-hero .sub-text{font-size:0.72rem;font-weight:400;opacity:0.85;display:block;margin-top:1px}
+    .btn-call-hero{display:flex;align-items:center;justify-content:center;gap:9px;color:rgba(255,255,255,0.55);font-size:0.86rem;text-decoration:none;transition:color 0.2s;padding:4px 0}
+    .btn-call-hero:hover{color:rgba(255,255,255,0.9)}
+
+    .hero-stats{display:flex;gap:0;margin-top:30px;animation:fadeUp 0.6s 0.5s both;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;overflow:hidden}
+    .hstat{flex:1;padding:16px 18px;text-align:center;border-right:1px solid rgba(255,255,255,0.07)}
+    .hstat:last-child{border-right:none}
+    .hstat-n{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:700;color:var(--gold);line-height:1}
+    .hstat-l{font-size:0.65rem;color:rgba(255,255,255,0.42);text-transform:uppercase;letter-spacing:1px;margin-top:3px}
+
+    /* ─── FORM CARD ─── */
+    .hero-right{animation:fadeUp 0.7s 0.25s both}
+    .form-card{background:#fff;border-radius:20px;padding:32px 28px;box-shadow:0 40px 80px rgba(0,0,0,0.45),0 0 0 1px rgba(201,168,76,0.2);position:relative;overflow:hidden}
+    .form-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold),var(--gold2) 50%,var(--gold))}
+    .form-promo{background:linear-gradient(135deg,#fffbec,#fef3c7);border:1.5px solid var(--gold);border-radius:10px;padding:9px 13px;margin-bottom:16px;font-size:0.8rem;color:#7c5507;display:flex;align-items:flex-start;gap:8px;line-height:1.45}
+    .form-promo strong{color:#92600a;display:block}
+    .form-title{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--navy);margin-bottom:3px}
+    .form-sub{font-size:0.81rem;color:var(--gray);margin-bottom:18px;display:flex;align-items:center;gap:6px}
+    .form-sub .dot{width:5px;height:5px;background:var(--green2);border-radius:50%;flex-shrink:0}
+    .fg{margin-bottom:10px}
+    .fg label{display:block;font-size:0.75rem;font-weight:600;color:var(--navy);margin-bottom:4px;letter-spacing:0.2px}
+    .fg input,.fg select{width:100%;padding:10px 12px;border:1.5px solid #e5e7eb;border-radius:8px;font-family:'Outfit',sans-serif;font-size:0.88rem;color:var(--navy);background:#fafafa;outline:none;transition:all 0.22s;-webkit-appearance:none}
+    .fg input:focus,.fg select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,0.13);background:#fff}
+    .btn-form{width:100%;padding:14px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;font-family:'Outfit',sans-serif;font-size:0.95rem;font-weight:800;border:none;border-radius:10px;cursor:pointer;margin-top:6px;transition:all 0.25s;letter-spacing:0.3px}
+    .btn-form:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(13,30,48,0.3)}
+    .form-micro{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:9px;font-size:0.72rem;color:var(--gray)}
+    .form-perks{display:flex;flex-direction:column;gap:6px;margin-top:12px;padding-top:12px;border-top:1px solid #f0f0f0}
+    .fperk{display:flex;align-items:center;gap:8px;font-size:0.77rem;color:#374151}
+    .fperk-bar{width:12px;height:1.5px;background:var(--gold);flex-shrink:0;border-radius:2px}
+
+    /* ─── TRUST BAR ─── */
+    .trust-bar{background:var(--gold);padding:13px 40px;display:flex;justify-content:center;align-items:center;gap:36px;flex-wrap:wrap}
+    .ti{display:flex;align-items:center;gap:7px;font-size:0.79rem;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:0.4px;white-space:nowrap}
+
+    /* ─── SOCIAL PROOF TICKER ─── */
+    .ticker-wrap{background:var(--navy2);overflow:hidden;padding:11px 0;border-top:1px solid rgba(255,255,255,0.06);border-bottom:1px solid rgba(255,255,255,0.06)}
+    .ticker-track{display:flex;gap:0;animation:tickerScroll 28s linear infinite;width:max-content}
+    .ticker-track:hover{animation-play-state:paused}
+    @keyframes tickerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+    /* ─── NUMBERS / COUNTERS ─── */
+    .numbers-section{background:var(--navy2);padding:56px 60px}
+    .numbers-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:rgba(255,255,255,0.06);border-radius:18px;overflow:hidden}
+    .num-item{background:var(--navy2);padding:36px 24px;text-align:center;transition:background 0.3s;position:relative}
+    .num-item::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:0;transition:opacity 0.3s}
+    .num-item:hover{background:var(--navy3)}
+    .num-item:hover::after{opacity:1}
+    .num-n{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;color:var(--gold);line-height:1;margin-bottom:4px}
+    .num-l{font-size:0.75rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1.2px;margin-top:6px;line-height:1.4}
+
+    /* ─── PAIN SECTION ─── */
+    .pain-section{background:var(--navy3);padding:90px 60px;position:relative;overflow:hidden}
+    .pain-section::before{content:'';position:absolute;top:-200px;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(201,168,76,0.07),transparent 70%);pointer-events:none}
+    .pain-inner{max-width:1100px;margin:0 auto}
+    .s-label{font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+    .s-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:700;color:var(--white);line-height:1.15;margin-bottom:10px}
+    .s-title .g{color:var(--gold)}
+    .pain-tagline{font-size:1.2rem;font-weight:700;color:var(--gold2);margin-bottom:44px;letter-spacing:0.2px}
+    .pain-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px}
+    .pain-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.09);border-radius:14px;padding:24px 18px;text-align:center;transition:all 0.3s;cursor:default;position:relative;overflow:hidden}
+    .pain-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(201,168,76,0.08),transparent);opacity:0;transition:opacity 0.3s}
+    .pain-card:hover{border-color:rgba(201,168,76,0.4);transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,0.2)}
+    .pain-card:hover::before{opacity:1}
+    .pain-icon{width:44px;height:44px;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.25);border-radius:10px;color:var(--gold)}
+    .pain-card p{color:rgba(255,255,255,0.78);font-size:0.88rem;line-height:1.62;position:relative}
+    .pain-cta-wrap{text-align:center}
+    .pain-cta-copy{color:rgba(255,255,255,0.6);font-size:0.97rem;line-height:1.7;margin-bottom:22px;max-width:580px;margin-left:auto;margin-right:auto}
+    .pain-cta-copy strong{color:rgba(255,255,255,0.9)}
+    .btn-gold{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--navy);font-weight:700;font-size:0.98rem;padding:15px 34px;border-radius:10px;text-decoration:none;transition:all 0.3s;box-shadow:0 6px 24px rgba(201,168,76,0.35)}
+    .btn-gold:hover{background:var(--gold2);transform:translateY(-3px);box-shadow:0 12px 36px rgba(201,168,76,0.5)}
+
+    /* ─── COMPARE ─── */
+    .compare-section{background:var(--white);padding:90px 60px}
+    .compare-inner{max-width:960px;margin:0 auto}
+    .compare-head-wrap{margin-bottom:44px}
+    .compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .compare-col{border-radius:16px;padding:28px 26px}
+    .compare-col.before{background:#fef2f2;border:1.5px solid #fecaca}
+    .compare-col.after{background:#f0fdf4;border:1.5px solid #86efac}
+    .compare-heading{font-weight:800;font-size:0.97rem;margin-bottom:18px;display:flex;align-items:center;gap:9px}
+    .compare-col.before .compare-heading{color:#991b1b}
+    .compare-col.after .compare-heading{color:#166534}
+    .compare-list{display:flex;flex-direction:column;gap:11px}
+    .ci{display:flex;align-items:flex-start;gap:10px;font-size:0.86rem;color:#374151;line-height:1.55}
+    .ci-ico{flex-shrink:0;font-size:1rem;margin-top:0px}
+
+    /* ─── SERVICES ─── */
+    .services{padding:90px 60px;background:var(--cream)}
+    .services-head{max-width:1100px;margin:0 auto 48px}
+    .s-subtitle{font-family:'Cormorant Garamond',serif;font-size:clamp(1.1rem,1.8vw,1.35rem);font-weight:600;color:var(--navy2);margin-bottom:10px}
+    .s-text{font-size:0.95rem;color:var(--gray);max-width:580px;line-height:1.72}
+    .services-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .svc{background:var(--white);border-radius:16px;padding:30px 24px;border:1.5px solid transparent;transition:all 0.35s;position:relative;overflow:hidden}
+    .svc::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold2));transform:scaleX(0);transform-origin:left;transition:transform 0.35s}
+    .svc:hover{border-color:rgba(201,168,76,0.35);transform:translateY(-5px);box-shadow:0 20px 44px rgba(13,27,42,0.1)}
+    .svc:hover::after{transform:scaleX(1)}
+    .svc-n{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:900;color:rgba(13,27,42,0.06);line-height:1;margin-bottom:8px}
+    .svc h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:8px;line-height:1.3}
+    .svc p{font-size:0.83rem;color:#4b5563;line-height:1.68}
+
+    /* ─── PROCESS ─── */
+    .process-section{background:var(--navy);padding:90px 60px}
+    .process-inner{max-width:1100px;margin:0 auto}
+    .process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;position:relative}
+    .process-steps::before{content:'';position:absolute;top:27px;left:12%;right:12%;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold2) 50%,var(--gold));z-index:0;opacity:0.5}
+    .pstep{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 18px;position:relative;z-index:1}
+    .pstep-num{width:54px;height:54px;border-radius:50%;background:var(--navy2);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--gold);margin-bottom:16px;flex-shrink:0;transition:all 0.3s}
+    .pstep:hover .pstep-num{background:var(--gold);color:var(--navy)}
+    .pstep-title{font-weight:700;font-size:0.93rem;color:var(--white);margin-bottom:8px}
+    .pstep-desc{font-size:0.81rem;color:rgba(255,255,255,0.5);line-height:1.6}
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials{background:var(--white);padding:90px 60px}
+    .testi-inner{max-width:1100px;margin:0 auto}
+    .testi-head{margin-bottom:48px}
+    .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .tcard{background:var(--cream);border-radius:18px;padding:28px 24px;border:1.5px solid rgba(13,27,42,0.06);position:relative;transition:all 0.3s}
+    .tcard:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(0,0,0,0.09);border-color:rgba(201,168,76,0.3)}
+    .tcard-q{font-family:'Cormorant Garamond',serif;font-size:4rem;color:var(--gold);opacity:0.22;position:absolute;top:6px;left:20px;line-height:1}
+    .tcard-stars{color:#f59e0b;font-size:0.8rem;letter-spacing:1px;margin-bottom:3px}
+    .tcard-text{font-size:0.9rem;color:#374151;line-height:1.75;font-style:italic;padding-top:26px;margin-bottom:20px}
+    .tcard-author{display:flex;align-items:center;gap:11px}
+    .tcard-avatar{width:40px;height:40px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Cormorant Garamond',serif;font-weight:700;font-size:0.95rem;flex-shrink:0}
+    .tcard-name{font-weight:700;font-size:0.86rem;color:var(--navy)}
+    .tcard-biz{font-size:0.74rem;color:var(--gray);margin-top:2px}
+
+    /* ─── CLIENTS ─── */
+    .clients-section{background:var(--cream);padding:52px 60px;border-top:1px solid rgba(13,27,42,0.06)}
+    .clients-inner{max-width:1100px;margin:0 auto}
+    .clients-label{font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gray);margin-bottom:6px}
+    .clients-title{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;color:var(--navy);margin-bottom:28px}
+    .clients-logos{display:flex;align-items:center;gap:36px;flex-wrap:wrap}
+    .clogo{height:44px;object-fit:contain;filter:grayscale(100%) opacity(0.5);transition:all 0.3s;max-width:140px}
+    .clogo:hover{filter:grayscale(0%) opacity(1);transform:scale(1.05)}
+    .clogo-txt{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:rgba(13,30,48,0.4);letter-spacing:1px;padding:11px 20px;border:1.5px solid rgba(13,30,48,0.1);border-radius:8px;transition:all 0.3s;background:var(--white)}
+    .clogo-txt:hover{border-color:var(--gold);color:var(--navy);box-shadow:0 4px 18px rgba(201,168,76,0.15)}
+
+    /* ─── WHY ─── */
+    .why{background:var(--navy3);padding:90px 60px;position:relative;overflow:hidden}
+    .why::after{content:'';position:absolute;bottom:-200px;left:-200px;width:550px;height:550px;background:radial-gradient(circle,rgba(201,168,76,0.07),transparent 70%);pointer-events:none}
+    .why-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+    .why-left{}
+    .why-left .s-title{font-size:clamp(1.7rem,3vw,2.5rem)}
+    .why-left .body-copy{color:rgba(255,255,255,0.58);line-height:1.75;font-size:0.97rem;margin-bottom:10px}
+    .priority-quote{color:rgba(255,255,255,0.78);font-style:italic;font-size:0.93rem;line-height:1.7;margin-bottom:28px;border-left:3px solid var(--gold);padding-left:14px}
+    .why-list{list-style:none;display:flex;flex-direction:column;gap:0}
+    .wli{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.06)}
+    .wli:last-child{border-bottom:none}
+    .wli-ico{width:22px;height:22px;background:rgba(201,168,76,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+    .wli span{color:rgba(255,255,255,0.8);font-size:0.91rem;line-height:1.55}
+    .why-right{display:grid;grid-template-columns:1fr 1fr;gap:13px;position:relative;z-index:1}
+    .wstat{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:28px 18px;text-align:center;transition:all 0.3s}
+    .wstat:hover{background:rgba(201,168,76,0.09);border-color:rgba(201,168,76,0.25);transform:translateY(-3px)}
+    .wstat.wide{grid-column:span 2;background:rgba(201,168,76,0.08);border-color:rgba(201,168,76,0.2)}
+    .wstat-n{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:700;color:var(--gold);line-height:1;margin-bottom:6px}
+    .wstat-l{font-size:0.74rem;color:rgba(255,255,255,0.45);text-transform:uppercase;letter-spacing:1.2px}
+
+    /* ─── RISK REVERSAL ─── */
+    .risk-section{background:var(--navy);padding:52px 60px}
+    .risk-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .risk-item{display:flex;gap:15px;align-items:flex-start;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:14px;padding:22px 20px;transition:all 0.3s}
+    .risk-item:hover{background:rgba(201,168,76,0.06);border-color:rgba(201,168,76,0.2)}
+    .risk-icon{width:42px;height:42px;border-radius:10px;background:rgba(201,168,76,0.14);border:1px solid rgba(201,168,76,0.25);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+    .risk-text h4{font-weight:700;color:var(--white);font-size:0.92rem;margin-bottom:4px}
+    .risk-text p{font-size:0.8rem;color:rgba(255,255,255,0.5);line-height:1.6}
+
+    /* ─── FAQ ─── */
+    .faq-section{background:var(--white);padding:80px 60px}
+    .faq-inner{max-width:800px;margin:0 auto}
+    .faq-head{margin-bottom:36px}
+    .faq-item{border-bottom:1px solid rgba(13,30,48,0.09)}
+    .faq-q{display:flex;justify-content:space-between;align-items:center;padding:18px 0;cursor:pointer;font-weight:600;font-size:0.96rem;color:var(--navy);gap:16px;user-select:none}
+    .faq-q:hover{color:var(--navy2)}
+    .faq-icon{width:22px;height:22px;border:1.5px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold);font-size:1rem;transition:transform 0.3s}
+    .faq-item.open .faq-icon{transform:rotate(45deg)}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height 0.4s ease,padding 0.3s;font-size:0.88rem;color:var(--gray);line-height:1.75;padding:0}
+    .faq-item.open .faq-a{max-height:240px;padding-bottom:16px}
+
+    /* ─── VALUE PROMISE ─── */
+    .vp-section{background:var(--navy2);padding:48px 60px}
+    .vp-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .vp-item{display:flex;flex-direction:column;gap:8px;padding:24px 20px;background:rgba(255,255,255,0.04);border-radius:13px;border:1px solid rgba(255,255,255,0.07);transition:all 0.3s}
+    .vp-item:hover{background:rgba(201,168,76,0.07);border-color:rgba(201,168,76,0.22);transform:translateY(-3px)}
+    .vp-title{font-weight:700;color:var(--gold);font-size:0.97rem}
+    .vp-desc{color:rgba(255,255,255,0.6);font-size:0.85rem;line-height:1.6}
+
+    /* ─── FINAL CTA ─── */
+    .cta-final{background:var(--cream);padding:90px 60px;text-align:center;position:relative;overflow:hidden}
+    .cta-final::before{content:'';position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600&q=60') center/cover no-repeat;opacity:0.03;pointer-events:none}
+    .cta-final-inner{position:relative;z-index:1;max-width:700px;margin:0 auto}
+    .cta-pill{display:inline-block;background:var(--white);color:var(--navy);font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:20px;border:1px solid rgba(13,27,42,0.1)}
+    .cta-final h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);color:var(--navy);margin-bottom:14px;line-height:1.15}
+    .cta-final h2 em{color:var(--gold);font-style:normal}
+    .cta-final p{color:var(--gray);font-size:0.97rem;margin-bottom:28px;line-height:1.72}
+    .cta-checks{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+    .cta-check{display:flex;align-items:center;gap:7px;font-size:0.83rem;font-weight:600;color:var(--navy);background:var(--white);border:1px solid rgba(13,27,42,0.1);padding:7px 14px;border-radius:100px}
+    .cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .btn-final-wa{display:inline-flex;align-items:center;gap:10px;background:var(--green2);color:#fff;font-weight:800;font-size:1rem;padding:16px 32px;border-radius:10px;text-decoration:none;transition:all 0.3s;box-shadow:0 6px 24px rgba(34,197,94,0.4)}
+    .btn-final-wa:hover{background:var(--green);transform:translateY(-3px)}
+    .btn-final-call{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;font-weight:700;font-size:1rem;padding:16px 32px;border-radius:10px;text-decoration:none;transition:all 0.3s;box-shadow:0 6px 24px rgba(13,27,42,0.2)}
+    .btn-final-call:hover{background:var(--navy2);transform:translateY(-3px)}
+
+    /* ─── FOOTER ─── */
+    footer{background:var(--navy);padding:24px 60px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+    .footer-brand{font-family:'Cormorant Garamond',serif;font-weight:700;color:var(--white);font-size:1.05rem}
+    .footer-brand span{color:var(--gold)}
+    footer p{font-size:0.76rem;color:rgba(255,255,255,0.35)}
+
+    /* ─── FLOATING WA ─── */
+    .wa-float{position:fixed;bottom:22px;right:22px;z-index:500;display:flex;align-items:center;gap:9px;background:var(--green2);color:#fff;font-weight:700;font-size:0.84rem;padding:12px 18px;border-radius:100px;text-decoration:none;box-shadow:0 8px 30px rgba(34,197,94,0.45);transition:all 0.3s;animation:bounceIn 0.8s 2.5s both}
+    .wa-float:hover{background:var(--green);transform:scale(1.05)}
+    @keyframes bounceIn{0%{transform:scale(0) translateY(30px);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1) translateY(0);opacity:1}}
+
+    /* ─── STICKY MOBILE CTA ─── */
+    .sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:499;background:var(--green2);padding:12px 16px}
+    .sticky-cta a{display:flex;align-items:center;justify-content:center;gap:9px;color:#fff;font-weight:800;font-size:0.94rem;text-decoration:none}
+    @media(max-width:720px){.sticky-cta{display:block}.wa-float{display:none}body{padding-bottom:56px}}
+
+    /* ─── EXIT POPUP ─── */
+    .popup-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.65);z-index:2000;align-items:center;justify-content:center;padding:20px}
+    .popup-overlay.show{display:flex}
+    .popup-box{background:var(--white);border-radius:20px;padding:38px 32px;max-width:420px;width:100%;text-align:center;position:relative;box-shadow:0 40px 80px rgba(0,0,0,0.4);animation:fadeUp 0.35s ease both}
+    .popup-close{position:absolute;top:12px;right:14px;background:none;border:none;font-size:1.2rem;cursor:pointer;color:var(--gray)}
+    .popup-box h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--navy);margin-bottom:8px;line-height:1.2}
+    .popup-box p{font-size:0.88rem;color:var(--gray);line-height:1.65;margin-bottom:20px}
+    .popup-wa{display:flex;align-items:center;justify-content:center;gap:9px;background:var(--green2);color:#fff;font-weight:800;font-size:0.97rem;padding:13px 22px;border-radius:10px;text-decoration:none;margin-bottom:9px;transition:background 0.2s}
+    .popup-wa:hover{background:var(--green)}
+    .popup-skip{font-size:0.76rem;color:var(--gray);cursor:pointer;text-decoration:underline}
+
+    /* ─── ANIMATIONS ─── */
+    @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+    /* SCROLL REVEAL */
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity 0.65s ease,transform 0.65s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .rd1{transition-delay:0.1s}.rd2{transition-delay:0.2s}
+    .rd3{transition-delay:0.3s}.rd4{transition-delay:0.4s}
+
+    /* ─── RESPONSIVE ─── */
+    @media(max-width:1060px){
+      nav,nav.scrolled{padding:12px 28px}
+      .hero-inner{grid-template-columns:1fr;padding:88px 28px 52px;gap:36px}
+      .hero-right{display:flex;justify-content:center}
+      .form-card{max-width:520px;width:100%}
+      .numbers-inner{grid-template-columns:1fr 1fr}
+      .pain-grid{grid-template-columns:1fr 1fr}
+      .services-grid{grid-template-columns:1fr 1fr}
+      .testi-grid{grid-template-columns:1fr;max-width:500px;margin-left:auto;margin-right:auto}
+      .why-inner{grid-template-columns:1fr;gap:44px}
+      .risk-inner{grid-template-columns:1fr}
+      .trust-bar{padding:11px 20px;gap:16px}
+      .compare-inner{max-width:100%}
+    }
+    @media(max-width:720px){
+      nav,nav.scrolled{padding:10px 18px}
+      .nav-cta-btn{display:none}
+      .urgency-bar{padding:8px 14px}
+      .hero-inner{padding:80px 18px 44px;gap:28px}
+      .hero h1{font-size:2rem}
+      .numbers-section,.pain-section,.services,.compare-section,.process-section,.testimonials,.clients-section,.why,.risk-section,.faq-section,.vp-section,.cta-final{padding:60px 18px}
+      .pain-grid{grid-template-columns:1fr}
+      .services-grid{grid-template-columns:1fr}
+      .vp-inner{grid-template-columns:1fr}
+      .compare-grid{grid-template-columns:1fr}
+      .process-steps{grid-template-columns:1fr 1fr;gap:24px}
+      .process-steps::before{display:none}
+      .testi-grid{max-width:100%}
+      .why-right{grid-template-columns:1fr}
+      .wstat.wide{grid-column:span 1}
+      .numbers-inner{grid-template-columns:1fr 1fr}
+      footer{padding:18px;flex-direction:column;text-align:center}
+      .cta-btns{flex-direction:column;align-items:center}
+      .clients-logos{gap:20px;justify-content:center}
+      .hero-stats{flex-direction:column;gap:0;background:none;border:none}
+      .hstat{border-right:none;border-bottom:1px solid rgba(255,255,255,0.07)}
+      .hstat:last-child{border-bottom:none}
+    }
+    @media(max-width:420px){
+      .hero h1{font-size:1.8rem}
+      .form-card{padding:26px 18px}
+      .process-steps{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAV
+════════════════════════════════════════════ -->
+<nav id="nav">
+  <a href="#" class="nav-logo">ADG <span>28</span> Consultores</a>
+  <div class="nav-right">
+    <a href="tel:4422379144" class="nav-phone">
+      <svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      (442) 237-9144
+    </a>
+    <a href="https://wa.me/524422379144?text=Hola,%20me%20interesa%20una%20consulta%20gratuita" target="_blank" class="nav-cta-btn">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.113.549 4.099 1.51 5.831L0 24l6.336-1.483A11.948 11.948 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.003-1.37l-.36-.213-3.727.872.939-3.626-.234-.373A9.818 9.818 0 1112 21.818z"/></svg>
+      Consulta Gratis
+    </a>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="particles" id="particles"></div>
+  <div class="hero-inner">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Atendiendo ahora · Respuesta en &lt; 5 min</div>
+
+      <h1>
+        <span class="accent">Contador Fiscal en Querétaro</span>
+        ¿Pagas demasiado<br>de impuestos?<br><em class="gold">Nosotros lo resolvemos.</em>
+      </h1>
+
+      <p class="hero-sub">En ADG 28 Consultores <strong>eliminamos el estrés fiscal</strong> de tu empresa. Contadores certificados especializados en Pymes — cumplimos con el SAT, optimizamos tus impuestos y te damos <strong>control total de tus finanzas</strong>. Más de 35 años de experiencia en Querétaro.</p>
+
+      <div class="hooks" id="hookStrip">
+        <div class="hook">
+          <span class="hook-ico"><svg width="11" height="11" fill="none" viewBox="0 0 24 24" stroke="var(--gold)" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+          Reducimos tu carga fiscal de forma legal y estratégica
+        </div>
+        <div class="hook">
+          <span class="hook-ico"><svg width="11" height="11" fill="none" viewBox="0 0 24 24" stroke="var(--gold)" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+          Regularizamos tu empresa ante el SAT sin estrés
+        </div>
+        <div class="hook">
+          <span class="hook-ico"><svg width="11" height="11" fill="none" viewBox="0 0 24 24" stroke="var(--gold)" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+          Nóminas, IMSS y reportes financieros sin complicaciones
+        </div>
+        <div class="hook">
+          <span class="hook-ico"><svg width="11" height="11" fill="none" viewBox="0 0 24 24" stroke="var(--gold)" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+          Primera consulta completamente gratuita, sin compromiso
+        </div>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="https://wa.me/524422379144?text=Hola,%20me%20interesa%20una%20asesoría%20gratuita%20con%20ADG%2028%20Consultores" target="_blank" class="btn-wa-hero">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.113.549 4.099 1.51 5.831L0 24l6.336-1.483A11.948 11.948 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.003-1.37l-.36-.213-3.727.872.939-3.626-.234-.373A9.818 9.818 0 1112 21.818z"/></svg>
+          <span>Escríbenos por WhatsApp ahora
+            <span class="sub-text">Respondemos en menos de 5 minutos</span>
+          </span>
+        </a>
+        <a href="tel:4422379144" class="btn-call-hero">
+          <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          O llámanos directamente: (442) 237-9144
+        </a>
+      </div></div>
+
+    <!-- RIGHT: FORM -->
+    <div class="hero-right">
+      <div class="form-card">
+        <div class="form-promo">
+          <span style="display:inline-flex;align-items:center;color:var(--gold)"><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13H8.5a2.5 2.5 0 010-5C11 3 12 8 12 8zm0 0h3.5a2.5 2.5 0 000-5C13 3 12 8 12 8zM3 10h18M5 21h14a2 2 0 002-2v-7H3v7a2 2 0 002 2z"/></svg></span> <div><strong>Promo Abril — Cupos limitados</strong>Declaración Anual sin costo al contratar este mes</div>
+        </div>
+        <div class="form-title">Solicita tu asesoría gratuita</div>
+        <div class="form-sub"><span class="dot"></span>Sin compromiso · Respuesta en menos de 5 min</div>
+        <form onsubmit="handleSubmit(event)">
+          <div class="fg">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required/>
+          </div>
+          <div class="fg">
+            <label for="tel">Teléfono / WhatsApp</label>
+            <input type="tel" id="tel" placeholder="442 000 0000" required/>
+          </div>
+          <div class="fg">
+            <label for="servicio">¿En qué te podemos ayudar?</label>
+            <select id="servicio">
+              <option value="">Selecciona un tema</option>
+              <option>Reducir mis impuestos</option>
+              <option>Regularización ante el SAT</option>
+              <option>Contabilidad mensual</option>
+              <option>Nóminas, IMSS y reportes</option>
+              <option>Crear mi empresa</option>
+              <option>Controversia o auditoría SAT</option>
+              <option>Valuación de empresa</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-form">Quiero mi diagnóstico fiscal GRATIS →</button>
+        </form>
+        <div class="form-micro">
+          <svg width="12" height="12" fill="#22c55e" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          100% confidencial · No spam
+        </div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TRUST BAR
+════════════════════════════════════════════ -->
+<div class="trust-bar">
+  <div class="ti"><svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Contadores Certificados</div>
+  <div class="ti"><svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>+35 Años en Querétaro</div>
+  <div class="ti"><svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>+100 Empresas Satisfechas</div>
+  <div class="ti"><svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Consulta Gratuita · Sin Compromiso</div>
+  <div class="ti"><svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Calificación 4.9 / 5 ★</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     NUMBERS
+════════════════════════════════════════════ -->
+<section class="numbers-section">
+  <div class="numbers-inner reveal">
+    <div class="num-item">
+      <div class="num-n" data-target="35" data-prefix="+">+35</div>
+      <div class="num-l">Años sirviendo a empresas en Querétaro</div>
+    </div>
+    <div class="num-item">
+      <div class="num-n" data-target="100" data-prefix="+">+100</div>
+      <div class="num-l">Empresas y personas satisfechas</div>
+    </div>
+    <div class="num-item">
+      <div class="num-n" data-target="10" data-prefix="+">+10</div>
+      <div class="num-l">Áreas de servicio contable y fiscal</div>
+    </div>
+    <div class="num-item">
+      <div class="num-n">4.9 ★</div>
+      <div class="num-l">Calificación promedio de clientes</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PAIN POINTS
+════════════════════════════════════════════ -->
+<section class="pain-section">
+  <div class="pain-inner">
+    <div class="reveal">
+      <div class="s-label" style="font-size:13px;letter-spacing:2px;font-weight:800;color:var(--gold2)">¿Te suena familiar?</div>
+      <h2 class="s-title">Si respondiste sí a alguna,<br><span class="g">es momento de llamarnos.</span></h2>
+      </div>
+    <div class="pain-grid">
+      <div class="pain-card reveal rd1">
+        <div class="pain-icon"><svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+        <p>¿Tienes declaraciones atrasadas y no sabes cómo ponerte al corriente con el SAT?</p>
+      </div>
+      <div class="pain-card reveal rd2">
+        <div class="pain-icon"><svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg></div>
+        <p>¿Vives con miedo a una multa, recargo o auditoría del SAT en cualquier momento?</p>
+      </div>
+      <div class="pain-card reveal rd3">
+        <div class="pain-icon"><svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+        <p>¿Sientes que pagas demasiado de impuestos y no sabes si hay una forma legal de pagar menos?</p>
+      </div>
+      <div class="pain-card reveal rd4">
+        <div class="pain-icon"><svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></div>
+        <p>¿Tu contabilidad está desorganizada y no tienes claridad sobre la rentabilidad de tu negocio?</p>
+      </div>
+    </div>
+    <div class="pain-cta-wrap reveal">
+      <p class="pain-cta-copy">Entendemos los retos reales de las Pymes en Querétaro. <strong>Sabemos que tu tiempo vale — nosotros nos encargamos de los números para que tú te enfoques en crecer.</strong></p>
+      <a href="https://wa.me/524422379144?text=Hola,%20quiero%20mi%20diagnóstico%20fiscal%20gratuito" target="_blank" class="btn-gold">Quiero mi diagnóstico fiscal gratuito →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SERVICES
+════════════════════════════════════════════ -->
+<section class="services">
+  <div class="services-head reveal">
+    <div class="s-label">+10 Áreas de Servicio</div>
+    <h2 class="s-title" style="color:var(--navy)">La clave para un negocio exitoso:<br>¡Nuestros servicios!</h2>
+    <p class="s-subtitle">Soluciones contables, legales y fiscales para hacer crecer tu empresa</p>
+    <p class="s-text" style="margin-top:8px">No solo registramos facturas — optimizamos tus impuestos y maximizamos tu rentabilidad. Nuestra prioridad es comprender las necesidades individuales de cada cliente y brindar soluciones personalizadas que superen sus expectativas.</p>
+  </div>
+  <div class="services-grid">
+    <div class="svc reveal rd1">
+      <div class="svc-n">01</div>
+      <h3>Contabilidad Estratégica y Ahorro de Impuestos</h3>
+      <p>Nos encargamos de tu contabilidad y declaraciones fiscales aplicando estrategias legales para reducir tu carga tributaria — pagas solo lo que realmente debes.</p>
+    </div>
+    <div class="svc reveal rd2">
+      <div class="svc-n">02</div>
+      <h3>Regularización ante el SAT</h3>
+      <p>¿Declaraciones atrasadas o registros en desorden? Te ponemos al corriente con el SAT de forma eficiente, sin multas ni complicaciones innecesarias.</p>
+    </div>
+    <div class="svc reveal rd3">
+      <div class="svc-n">03</div>
+      <h3>Nóminas, IMSS y Reportes Financieros</h3>
+      <p>Gestionamos tu nómina, obligaciones ante el IMSS e INFONAVIT, y generamos reportes financieros claros para que tengas control total de tu empresa.</p>
+    </div>
+    <div class="svc reveal rd1">
+      <div class="svc-n">04</div>
+      <h3>Asesoría en Controversias Legales y Fiscales</h3>
+      <p>Te representamos ante el SAT y otras autoridades. Defensa experta y estratégica para proteger tu empresa y tu patrimonio en cualquier disputa.</p>
+    </div>
+    <div class="svc reveal rd2">
+      <div class="svc-n">05</div>
+      <h3>Formación y Creación de Empresas</h3>
+      <p>Desde la idea hasta la constitución legal. Te acompañamos para que tu empresa nazca con bases sólidas y fiscalmente optimizadas desde el primer día.</p>
+    </div>
+    <div class="svc reveal rd3">
+      <div class="svc-n">06</div>
+      <h3>Valuación de Empresas</h3>
+      <p>Emitimos dictámenes de valuación respaldados por corredores públicos certificados para decisiones estratégicas con total seguridad y certeza legal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     HOW IT WORKS
+════════════════════════════════════════════ -->
+<section class="process-section">
+  <div class="process-inner">
+    <div class="reveal" style="text-align:center;margin-bottom:0">
+      <div class="s-label" style="color:var(--gold);text-align:center">Proceso simple y transparente</div>
+      <h2 class="s-title" style="text-align:center;max-width:560px;margin:0 auto">¿Cómo trabajamos contigo?</h2>
+      <p style="color:rgba(255,255,255,0.5);font-size:0.93rem;text-align:center;margin-top:10px;max-width:480px;margin-left:auto;margin-right:auto">4 pasos simples y tu empresa estará en orden, protegida y pagando solo lo que corresponde.</p>
+    </div>
+    <div class="process-steps reveal">
+      <div class="pstep">
+        <div class="pstep-num">1</div>
+        <div class="pstep-title">Diagnóstico Gratuito</div>
+        <div class="pstep-desc">Analizamos tu situación fiscal sin costo. Identificamos riesgos y oportunidades de ahorro.</div>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">2</div>
+        <div class="pstep-title">Plan Personalizado</div>
+        <div class="pstep-desc">Te presentamos una propuesta a la medida con costos claros, sin sorpresas ni letras pequeñas.</div>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">3</div>
+        <div class="pstep-title">Nos Ponemos a Trabajar</div>
+        <div class="pstep-desc">Asignamos tu contador dedicado. Regularizamos, gestionamos y optimizamos todo ante el SAT.</div>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">4</div>
+        <div class="pstep-title">Reportes y Tranquilidad</div>
+        <div class="pstep-desc">Recibes reportes claros cada mes. Tú te enfocas en tu negocio — nosotros en los números.</div>
+      </div>
+    </div>
+  
+    <div style="text-align:center;margin-top:44px;padding-top:32px;border-top:1px solid rgba(255,255,255,0.1)">
+      <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.25rem,2.2vw,1.7rem);font-weight:700;color:var(--gold2);letter-spacing:0.4px">Gestión Financiera sin estrés &mdash; Resultados sin Sorpresas</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════════ -->
+<section class="testimonials">
+  <div class="testi-inner">
+    <div class="testi-head reveal">
+      <div class="s-label" style="color:var(--gold)">Testimonios</div>
+      <h2 class="s-title" style="color:var(--navy)">Empresas que crecieron con nosotros</h2>
+      <p style="color:var(--gray);font-size:0.95rem;max-width:520px;line-height:1.7;margin-top:8px">Nuestra historia es un testimonio de nuestro compromiso continuo con la calidad y el éxito de quienes confían en nosotros.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="tcard reveal rd1">
+        <div class="tcard-q">"</div>
+        <div class="tcard-stars">★★★★★</div>
+        <p class="tcard-text">Llevaba años pagando de más al SAT sin saberlo. ADG 28 revisó mi contabilidad, encontró oportunidades que nadie más había visto y en 3 meses mi carga fiscal bajó considerablemente. Profesionales de verdad.</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar">MR</div>
+          <div>
+            <div class="tcard-name">Miguel R.</div>
+            <div class="tcard-biz">Empresa de transportes, Querétaro</div>
+          </div>
+        </div>
+      </div>
+      <div class="tcard reveal rd2">
+        <div class="tcard-q">"</div>
+        <div class="tcard-stars">★★★★★</div>
+        <p class="tcard-text">Tenía declaraciones atrasadas de 2 años. El equipo de ADG 28 me regularizó sin multas y me explicó todo paso a paso. Ahora duermo tranquila sabiendo que todo está en orden. ¡Los recomiendo ampliamente!</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar">LC</div>
+          <div>
+            <div class="tcard-name">Laura C.</div>
+            <div class="tcard-biz">Directora de boutique, Querétaro</div>
+          </div>
+        </div>
+      </div>
+      <div class="tcard reveal rd3">
+        <div class="tcard-q">"</div>
+        <div class="tcard-stars">★★★★★</div>
+        <p class="tcard-text">Cuando abrí mi empresa no sabía nada de impuestos. ADG 28 me acompañó desde la constitución legal hasta la contabilidad mensual. Mi negocio lleva 4 años creciendo sin un solo susto fiscal.</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar">JA</div>
+          <div>
+            <div class="tcard-name">Jorge A.</div>
+            <div class="tcard-biz">Empresa de construcción, Querétaro</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     WHY US
+════════════════════════════════════════════ -->
+<section class="why">
+  <div class="why-inner">
+    <div class="why-left reveal">
+      <div class="s-label">¿Por qué elegirnos?</div>
+      <h2 class="s-title">¿Por qué elegir<br><span class="g">ADG 28 Consultores?</span></h2>
+      <p class="body-copy">No somos un despacho más. Somos el socio estratégico que tu empresa necesita para crecer con orden, control y tranquilidad fiscal.</p>
+      <p class="priority-quote">Nuestra prioridad es comprender las necesidades individuales de cada cliente y brindar soluciones personalizadas que superen sus expectativas.</p>
+      <ul class="why-list" id="whyList">
+        <li class="wli"><span class="wli-ico"><svg width="11" height="11" fill="none" viewBox="0 0 24 24" stroke="var(--gold)" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span><span>Contadores certificados y especializados en Pymes</span></li>
+        <li class="wli"><span class="wli-ico"><svg width="11" height="11" fill="none" viewBox="0 0 24 24" stroke="var(--gold)" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span><span>Expertos en prevención de riesgos fiscales y legales</span></li>
+        <li class="wli"><span class="wli-ico"><svg width="11" height="11" fill="none" viewBox="0 0 24 24" stroke="var(--gold)" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span><span>Más de 35 años sirviendo empresas en Querétaro</span></li>
+        <li class="wli"><span class="wli-ico"><svg width="11" height="11" fill="none" viewBox="0 0 24 24" stroke="var(--gold)" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span><span>Atención personalizada — no eres un número</span></li>
+        <li class="wli"><span class="wli-ico"><svg width="11" height="11" fill="none" viewBox="0 0 24 24" stroke="var(--gold)" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span><span>Respuesta en menos de 1 hora en horario de oficina</span></li>
+        <li class="wli"><span class="wli-ico"><svg width="11" height="11" fill="none" viewBox="0 0 24 24" stroke="var(--gold)" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span><span>Precios justos y transparentes — sin sorpresas</span></li>
+      </ul>
+    </div>
+    <div class="why-right reveal">
+      <div class="wstat wide">
+        <div class="wstat-n">+35</div>
+        <div class="wstat-l">Años de trayectoria ininterrumpida en Querétaro</div>
+      </div>
+      <div class="wstat">
+        <div class="wstat-n">+10</div>
+        <div class="wstat-l">Áreas de servicio fiscal y contable</div>
+      </div>
+      <div class="wstat">
+        <div class="wstat-n">100%</div>
+        <div class="wstat-l">Enfoque en tu éxito</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE PROMISE unified with risk -->
+<section class="vp-section" style="background:var(--navy)">
+  <div class="vp-inner" style="max-width:1100px;margin:0 auto;padding:0">
+    <div class="vp-item reveal rd1" style="border-color:rgba(201,168,76,0.15)">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.22);display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0"><svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
+        <div class="vp-title" style="margin:0">Consulta 100% Gratuita</div>
+      </div>
+      <div class="vp-desc">Tu primera sesión no tiene costo ni compromiso. Si no te convencemos, no firmas nada.</div>
+    </div>
+    <div class="vp-item reveal rd2" style="border-color:rgba(201,168,76,0.15)">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.22);display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0"><svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="vp-title" style="margin:0">Cero Multas</div>
+      </div>
+      <div class="vp-desc">Blindamos tu empresa ante el SAT con revisiones preventivas y estrategias de cumplimiento permanente.</div>
+    </div>
+    <div class="vp-item reveal rd3" style="border-color:rgba(201,168,76,0.15)">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.22);display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0"><svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+        <div class="vp-title" style="margin:0">Eficiencia Fiscal</div>
+      </div>
+      <div class="vp-desc">Estrategias 100% legales para que pagues solo lo que realmente te corresponde.</div>
+    </div>
+    <div class="vp-item reveal rd1" style="border-color:rgba(201,168,76,0.15)">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.22);display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0"><svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></div>
+        <div class="vp-title" style="margin:0">Reportes Claros</div>
+      </div>
+      <div class="vp-desc">Información financiera en tiempo real para que entiendas tus ganancias y tomes mejores decisiones.</div>
+    </div>
+    <div class="vp-item reveal rd2" style="border-color:rgba(201,168,76,0.15)">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.22);display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0"><svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 00-3 0v2a7.5 7.5 0 0015 0v-5a1.5 1.5 0 00-3 0m-6-3V11m0-5.5v-1a1.5 1.5 0 013 0v1m0 0V11m0-5.5a1.5 1.5 0 013 0v3m0 0V11"/></svg></div>
+        <div class="vp-title" style="margin:0">Sin Permanencia Forzosa</div>
+      </div>
+      <div class="vp-desc">Trabajamos mes a mes. Si no estás 100% satisfecho, eres libre de salir cuando quieras.</div>
+    </div>
+    <div class="vp-item reveal rd3" style="border-color:rgba(201,168,76,0.15)">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.22);display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0"><svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+        <div class="vp-title" style="margin:0">Respuesta en &lt; 5 Minutos</div>
+      </div>
+      <div class="vp-desc">Respondemos en menos de 5 minutos por WhatsApp. Pruébalo.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FAQ
+════════════════════════════════════════════ -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <div class="faq-head reveal">
+      <div class="s-label" style="color:var(--gold)">Preguntas frecuentes</div>
+      <h2 class="s-title" style="color:var(--navy)">Lo que más nos preguntan</h2>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>¿Cuánto cuesta la primera consulta?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a">La primera consulta es completamente gratuita y sin ningún tipo de compromiso. Te hacemos un diagnóstico fiscal de tu situación y te explicamos exactamente cómo podemos ayudarte — sin cobrar un peso por esa sesión.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>¿Pueden regularizarme si tengo declaraciones atrasadas?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a">Sí, es uno de nuestros servicios más solicitados. Te regularizamos ante el SAT de forma eficiente, evitando multas y recargos innecesarios. Muchos de nuestros clientes llegaron con 2 o más años de atraso y los pusimos al corriente.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>¿Trabajan con Pymes y emprendedores o solo empresas grandes?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a">Nos especializamos precisamente en Pymes, emprendedores y profesionistas independientes. Entendemos sus necesidades y presupuestos. No necesitas ser una empresa grande para tener contabilidad de primer nivel.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>¿En cuánto tiempo responden después de contactarlos?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a">A diferencia de la mayoría de los despachos contables, en ADG 28 siempre estamos disponibles cuando el cliente lo requiera — incluso sábados y domingos. Nuestro horario regular es Lunes a Viernes de 9am a 7pm, pero si tienes una urgencia un fin de semana, escríbenos y te atendemos. Esa disponibilidad y compromiso con el cliente es una de las cosas que más nos diferencia.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>¿Qué incluye la Promoción de Abril?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a">Al contratar cualquiera de nuestros servicios de contabilidad mensual durante Abril, realizamos tu Declaración Anual sin costo adicional. Los cupos son limitados — escríbenos para conocer disponibilidad.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>¿Puedo cambiar de contador y llevarles mi contabilidad actual?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a">Sí. Hacemos el traspaso de forma ordenada, revisamos el historial de tu contabilidad y nos aseguramos de que quede todo correcto desde el primer mes. Es un proceso sencillo que nos encargamos de gestionar por ti.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FINAL CTA
+════════════════════════════════════════════ -->
+<section class="cta-final">
+  <div class="cta-final-inner reveal">
+    <div class="cta-pill">Consulta Gratuita · Sin Compromisos · Cupos Limitados</div>
+    <h2>Tu empresa merece un contador que <em>trabaje para hacerla crecer.</em></h2>
+    <p>Más de 100 empresas en Querétaro ya optimizaron sus finanzas con ADG 28. <strong>Agenda hoy tu consulta sin costo.</strong> Nos encargamos de los números para que tú te enfoques en lo que más importa: tu negocio.</p>
+    <div class="cta-checks">
+      <div class="cta-check"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="var(--navy)" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Diagnóstico sin costo</div>
+      <div class="cta-check"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="var(--navy)" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Expertos certificados</div>
+      <div class="cta-check"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="var(--navy)" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Respuesta en 5 minutos</div>
+      <div class="cta-check"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="var(--navy)" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Sin permanencia forzosa</div>
+    </div>
+    <div class="cta-btns">
+      <a href="https://wa.me/524422379144?text=Hola,%20me%20interesa%20una%20asesoría%20gratuita%20con%20ADG%2028%20Consultores" target="_blank" class="btn-final-wa">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.113.549 4.099 1.51 5.831L0 24l6.336-1.483A11.948 11.948 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.003-1.37l-.36-.213-3.727.872.939-3.626-.234-.373A9.818 9.818 0 1112 21.818z"/></svg>
+        Escribir por WhatsApp
+      </a>
+      <a href="tel:4422379144" class="btn-final-call">
+        <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        Llamar · (442) 237-9144
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-brand">ADG <span>28</span> Consultores</div>
+  <p style="display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;color:rgba(255,255,255,0.35);font-size:0.76rem;line-height:1.6"><span style="display:flex;align-items:center;gap:5px"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0zM15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>Av. Ejército Republicano 119-1, Col. Carretas, Querétaro</span> &nbsp;·&nbsp; <span style="display:flex;align-items:center;gap:5px"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Lun–Vie 9am–7pm · Atención especial Sáb y Dom</span> &nbsp;·&nbsp; <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="92f0e7e8fdfcf3f6f5a0aad2fde7e6fefdfdf9bcf1fdff">[email&#160;protected]</a> &nbsp;·&nbsp; (442) 237-9144</p>
+  <p>© 2026 ADG 28 Consultores. Todos los derechos reservados.</p>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     FLOATING WA
+════════════════════════════════════════════ -->
+<a href="https://wa.me/524422379144?text=Hola,%20me%20interesa%20una%20consulta%20gratuita" target="_blank" class="wa-float">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.113.549 4.099 1.51 5.831L0 24l6.336-1.483A11.948 11.948 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.003-1.37l-.36-.213-3.727.872.939-3.626-.234-.373A9.818 9.818 0 1112 21.818z"/></svg>
+  Consulta Gratis
+</a>
+
+<!-- Sticky mobile CTA -->
+<div class="sticky-cta">
+  <a href="https://wa.me/524422379144?text=Hola,%20me%20interesa%20una%20asesoría%20gratuita" target="_blank">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.113.549 4.099 1.51 5.831L0 24l6.336-1.483A11.948 11.948 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.003-1.37l-.36-.213-3.727.872.939-3.626-.234-.373A9.818 9.818 0 1112 21.818z"/></svg>
+    Consulta Gratuita · WhatsApp Ahora
+  </a>
+</div>
+
+<!-- Exit Intent Popup -->
+<div class="popup-overlay" id="exitPopup">
+  <div class="popup-box">
+    <button class="popup-close" onclick="closePopup()">✕</button>
+    <div style="width:54px;height:54px;margin:0 auto 14px;background:rgba(201,168,76,0.12);border:1.5px solid var(--gold);border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--gold)"><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13H8.5a2.5 2.5 0 010-5C11 3 12 8 12 8zm0 0h3.5a2.5 2.5 0 000-5C13 3 12 8 12 8zM3 10h18M5 21h14a2 2 0 002-2v-7H3v7a2 2 0 002 2z"/></svg></div>
+    <h3>¡Espera! Antes de irte…</h3>
+    <p>No pierdas la <strong>Promoción de Abril</strong>: Declaración Anual <strong>sin costo</strong> al contratar este mes.<br><br>Cupos muy limitados — escríbenos ahora.</p>
+    <a href="https://wa.me/524422379144?text=Hola,%20vi%20la%20promoción%20de%20Abril%20y%20quiero%20reservar%20mi%20lugar" target="_blank" class="popup-wa" onclick="closePopup()">
+      Quiero aprovechar la promoción →
+    </a>
+    <div class="popup-skip" onclick="closePopup()">No me interesa, gracias</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     SCRIPTS
+════════════════════════════════════════════ -->
+<script>
+(function() {
+
+  // ── NAV SCROLL ──────────────────────────────────────────────────────────────
+  var nav = document.getElementById('nav');
+  window.addEventListener('scroll', function() {
+    if (nav) nav.classList.toggle('scrolled', window.scrollY > 20);
+    checkReveal();
+    checkCounters();
+  }, { passive: true });
+
+  // ── PARTICLES ───────────────────────────────────────────────────────────────
+  var pc = document.getElementById('particles');
+  if (pc) {
+    for (var i = 0; i < 16; i++) {
+      var p = document.createElement('div');
+      p.className = 'particle';
+      p.style.cssText = 'left:' + (Math.random()*100) + '%;--dur:' + (7+Math.random()*10) + 's;--delay:' + (Math.random()*9) + 's';
+      pc.appendChild(p);
+    }
+  }
+
+  // ── HOOK STRIP ANIMATION ────────────────────────────────────────────────────
+  var hooks = document.querySelectorAll('#hookStrip .hook');
+  hooks.forEach(function(h, i) {
+    setTimeout(function() { h.classList.add('on'); }, 600 + i * 480);
+  });
+
+  // ── SCROLL REVEAL ───────────────────────────────────────────────────────────
+  function checkReveal() {
+    var els = document.querySelectorAll('.reveal:not(.visible)');
+    var wh = window.innerHeight;
+    els.forEach(function(el) {
+      var top = el.getBoundingClientRect().top;
+      if (top < wh - 40) el.classList.add('visible');
+    });
+  }
+  // Run on load + scroll
+  window.addEventListener('load', function() {
+    setTimeout(checkReveal, 50);
+    setTimeout(checkReveal, 300);
+    setTimeout(checkReveal, 800);
+  });
+  checkReveal();
+
+  // ── ANIMATED COUNTERS ───────────────────────────────────────────────────────
+  function animateCounter(el) {
+    if (el.dataset.counted) return;
+    el.dataset.counted = '1';
+    var target = parseInt(el.dataset.target);
+    var prefix = el.dataset.prefix || '';
+    if (!target) return;
+    var v = 0, inc = target / 50;
+    var iv = setInterval(function() {
+      v = Math.min(v + inc, target);
+      el.textContent = prefix + Math.round(v);
+      if (v >= target) { el.textContent = prefix + target; clearInterval(iv); }
+    }, 28);
+  }
+  function checkCounters() {
+    var els = document.querySelectorAll('.num-n[data-target]');
+    var wh = window.innerHeight;
+    els.forEach(function(el) {
+      if (el.getBoundingClientRect().top < wh + 100) animateCounter(el);
+    });
+  }
+  window.addEventListener('load', function() {
+    setTimeout(checkCounters, 400);
+    setTimeout(checkCounters, 1200);
+  });
+  checkCounters();
+
+  // ── FAQ TOGGLE ──────────────────────────────────────────────────────────────
+  window.toggleFaq = function(el) {
+    var item = el.parentElement;
+    var isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function(i) { i.classList.remove('open'); });
+    if (!isOpen) item.classList.add('open');
+  };
+
+  // ── EXIT POPUP ──────────────────────────────────────────────────────────────
+  var popupShown = false;
+  document.addEventListener('mouseleave', function(e) {
+    if (e.clientY < 10 && !popupShown && !sessionStorage.getItem('popupClosed')) {
+      popupShown = true;
+      var p = document.getElementById('exitPopup');
+      if (p) p.classList.add('show');
+    }
+  });
+  setTimeout(function() {
+    if (!popupShown && !sessionStorage.getItem('popupClosed')) {
+      popupShown = true;
+      var p = document.getElementById('exitPopup');
+      if (p) p.classList.add('show');
+    }
+  }, 50000);
+  window.closePopup = function() {
+    var p = document.getElementById('exitPopup');
+    if (p) p.classList.remove('show');
+    sessionStorage.setItem('popupClosed', '1');
+  };
+
+  // ── FORM → WHATSAPP ─────────────────────────────────────────────────────────
+  window.handleSubmit = function(e) {
+    e.preventDefault();
+    var nombre  = (document.getElementById('nombre') || {}).value || '';
+    var tel     = (document.getElementById('tel') || {}).value || '';
+    var servicio = (document.getElementById('servicio') || {}).value || '';
+    var text = 'Hola, me interesa una asesoría gratuita con ADG 28 Consultores.';
+    if (nombre.trim())   text += '%0ANombre: '   + encodeURIComponent(nombre.trim());
+    if (tel.trim())      text += '%0ATeléfono: ' + encodeURIComponent(tel.trim());
+    if (servicio)        text += '%0AServicio: ' + encodeURIComponent(servicio);
+    window.open('https://wa.me/524422379144?text=' + text, '_blank');
+  };
+
+})();
+</script><script>
+  // ── NAV scroll ──
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // ── PARTICLES ──
+  const pc = document.getElementById('particles');
+  if (pc) {
+    for (let i = 0; i < 16; i++) {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      p.style.cssText = `left:${Math.random()*100}%;--dur:${7+Math.random()*10}s;--delay:${Math.random()*9}s`;
+      pc.appendChild(p);
+    }
+  }
+
+  // ── ANIMATED COUNTERS ──
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const prefix = el.dataset.prefix || '';
+    if (!target || el.dataset.counted) return;
+    el.dataset.counted = '1';
+    let v = 0;
+    const inc = target / 50;
+    const iv = setInterval(() => {
+      v = Math.min(v + inc, target);
+      el.textContent = prefix + Math.round(v);
+      if (v >= target) { el.textContent = prefix + target; clearInterval(iv); }
+    }, 28);
+  }
+  // IntersectionObserver + scroll fallback
+  if ('IntersectionObserver' in window) {
+    const cntObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) animateCounter(e.target); });
+    }, { threshold: 0.01 });
+    document.querySelectorAll('.num-n[data-target]').forEach(el => cntObs.observe(el));
+  }
+  function checkCounters() {
+    document.querySelectorAll('.num-n[data-target]').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight + 200) animateCounter(el);
+    });
+  }
+  window.addEventListener('scroll', checkCounters, { passive: true });
+  setTimeout(checkCounters, 1500);
+
+  // ── FAQ ──
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // ── EXIT POPUP ──
+  let popupShown = false;
+  document.addEventListener('mouseleave', e => {
+    if (e.clientY < 10 && !popupShown && !sessionStorage.getItem('popupClosed')) {
+      popupShown = true;
+      document.getElementById('exitPopup').classList.add('show');
+    }
+  });
+  setTimeout(() => {
+    if (!popupShown && !sessionStorage.getItem('popupClosed')) {
+      popupShown = true;
+      document.getElementById('exitPopup').classList.add('show');
+    }
+  }, 50000);
+  function closePopup() {
+    document.getElementById('exitPopup').classList.remove('show');
+    sessionStorage.setItem('popupClosed', '1');
+  }
+
+  // ── FORM ──
+  function handleSubmit(e) {
+    e.preventDefault();
+    const nombre  = document.getElementById('nombre').value.trim();
+    const tel     = document.getElementById('tel').value.trim();
+        const servicio = document.getElementById('servicio').value;
+    let text = 'Hola, me interesa una asesoría gratuita con ADG 28 Consultores.';
+    if (nombre)   text += '%0ANombre: '   + encodeURIComponent(nombre);
+    if (tel)      text += '%0ATeléfono: ' + encodeURIComponent(tel);
+    if (empres
